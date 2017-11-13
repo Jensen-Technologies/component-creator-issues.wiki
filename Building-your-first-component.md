@@ -31,4 +31,4 @@ Lastly, you have the option to show the field on list view and you can decide if
   
   
   
-You can extend the component by adding multiple tables and [linking the tables](https://github.com/Jensen-Technologies/jcc/wiki/Linking-Tables) to each other. Component Creator also allows you to copy fields, tables and even full components. 
+You can extend the component by adding multiple tables and linking the tables to each other. Component Creator also allows you to copy fields, tables and even full components. 
